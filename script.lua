@@ -1,1 +1,1 @@
-local fakeban = "You has been banned Reason: Cheating & SkinChanger." game.Players.LocalPlayer:Kick(fakeban) 
+game.Players.LocalPlayer:kick("You has been banned Reason: Cheating & SkinChanger.")
